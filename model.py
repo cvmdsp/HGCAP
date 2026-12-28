@@ -202,9 +202,8 @@ class HCAF(nn.Module):
         return left_feat, right_feat
 
 
-# ================= DynamicConv2d =================
 class DynamicConv2d(nn.Module):
-    """动态卷积核 (IDConv)"""
+
 
     def __init__(self, dim, kernel_size=3, reduction_ratio=4, num_groups=2, bias=True):
         super().__init__()
@@ -252,7 +251,7 @@ class DynamicConv2d(nn.Module):
         return out
 
 
-# ================= SeparableConvEncoder =================
+
 class SeparableConvEncoder(nn.Module):
     def __init__(self, in_channels=1, hidden_dim=64):
         super().__init__()
@@ -268,7 +267,6 @@ class SeparableConvEncoder(nn.Module):
         return self.act(x)
 
 
-# ================= Hyperbolic GCN Layer =================
 class HyperbolicGCNLayer(nn.Module):
 
 
@@ -328,7 +326,6 @@ class HyperbolicGCNLayer(nn.Module):
         return x_out
 
 
-# ================= Hemisphere Processor (改进版) =================
 class HemisphereProcessorWithHTFM(nn.Module):
 
 
@@ -405,7 +402,7 @@ class HemisphereProcessorWithHTFM(nn.Module):
         return left_pooled, right_pooled
 
 
-# ================= Multi-Scale Pooling =================
+
 class MultiScalePoolingPostDynamic(nn.Module):
 
 
