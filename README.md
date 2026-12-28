@@ -1,2 +1,12 @@
-# HGCAP
-EEG emotion recognition faces inter-channel dynamics, non-Euclidean brain networks, hemispheric cooperation and inter-subject shift. We propose HGCAP: adaptive hyperbolic graph convolution, cross-hemisphere attention, multi-scale fusion and domain adaptation, reaching 91.08%/75.83% (SEED/SEED-IV) and 57.85%/60.31% (HBUED), surpassing prior work.
+HGCAP
+HGCAP: Hyperbolic Geometry-Driven Cross-Hemispheric Attention Perception Model for EEG Emotion Recognition
+
+Abstract
+
+EEG-based emotion recognition constitutes a vital research direction within affective computing, holding great application prospects for intelligent human--computer interaction, mental health monitoring, and brain--computer interface systems. Nevertheless, current approaches still encounter multiple obstacles in EEG-based emotion modeling, including insufficient modeling of dynamic dependencies among EEG channels, limited representation of the non-Euclidean structures of functional brain networks, inadequate exploitation of cooperative interactions between the left and right hemispheres, and weak model generalizability caused by inter-subject data distribution discrepancies. To address the aforementioned issues, a Hyperbolic Geometry-driven Cross-Hemispheric Attention Perception (HGCAP) model is proposed for EEG-based emotion recognition. First, an Adaptive Hyperbolic Dynamic Graph Convolution (AHDGC) module is designed to dynamically construct the adjacency matrix of the brain network and map brain-region features into hyperbolic space, thereby effectively modeling the non-Euclidean topological structures and hierarchical relationships of EEG signals. Second, a Hierarchical Cross-Hemisphere Attention Fusion (HCAF) module is built to fully capture functional connectivity and complementary information between the left and right brain regions through intra-hemispheric self-attention and inter-hemispheric cross-attention, which strengthens the model's capacity to characterize collaborative cross-hemispheric features. Subsequently, a Dynamic Multi-Scale Feature Awareness (DMFA) module is established to boost the model's capability to describe emotional features across distinct frequency bands through dynamic convolution and multi-scale feature fusion. Finally, a domain adaptation strategy is introduced to alleviate inter-subject distributional shifts, hence improving the model's generalization capability across subjects. Experimental results from cross-subject evaluations verify that the proposed model attains accuracies of 91.08\% and 75.83\% on the public SEED and SEED-IV datasets, respectively, and accuracies of 57.85\% and 60.31\% on the public HBUED dataset for valence and arousal recognition, respectively, surpassing prior approaches in EEG-based emotion recognition.
+
+Cite:Shuaiqi Liu, Yuan Zhang, Yujie Gu, Shuhuan Zhao, Cong Liu, Yanling An
+
+Requirements:
+● Python 3.8
+● Pytorch 2.4.1
